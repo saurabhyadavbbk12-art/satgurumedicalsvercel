@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231E9E63'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12V14z' fill='%23ffffff'/%3E%3C/svg%3E" />
+  
+  <title>Satguru Medicals | Genuine Medicines & Healthcare - Barabanki</title>
+  
+  <meta name="title" content="Satguru Medicals | Best Medical Store in Barabanki" />
+  <meta name="description" content="Satguru Medicals is a trusted pharmacy in Barabanki, UP. We provide 100% genuine medicines, pediatric care, dental supplies, and surgical items. Visit us at Satyapremi Nagar, Nawabganj." />
+  <meta name="keywords" content="medical store in barabanki, pharmacy near me, genuine medicines barabanki, satguru medicals, medical shop nawabganj, pediatric medicines, surgical supplies barabanki" />
+  <meta name="author" content="Satguru Medicals" />
+  <meta name="robots" content="index, follow" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Pharmacy",
+    "name": "Satguru Medicals",
+    "@id": "https://www.satgurumedicals.in",
+    "url": "https://www.satgurumedicals.in",
+    "telephone": "+917843858448",
+    "email": "satgurumedicalsbbk@gmail.com",
+    "priceRange": "₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "510, Satyapremi Nagar, Kamariya Bagh Road, Head Post Office",
+      "addressLocality": "Nawabganj, Barabanki",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "225001",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "10:00",
+      "closes": "19:00"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <style>
+    :root {
+      --pastel-pink: #FFF0F5;
+      --pastel-green: #E8F8F5;
+      --soft-yellow: #FFF9E6;
+      --sky-blue: #EBF5FB;
+      --primary-pink: #FF6B8B;
+      --primary-blue: #00A8E8;
+      --pharmacy-green: #1E9E63;
+      --text-dark: #2C3E50;
+      --text-muted: #5A7184;
+      --border-soft: #DCEAF2;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    html { scroll-behavior: smooth; }
+    body { color: var(--text-dark); line-height: 1.6; background-color: var(--pastel-green); background-image: radial-gradient(#d2f5e3 1.5px, transparent 1.5px), radial-gradient(#d2f5e3 1.5px, #e8f8f5 1.5px); background-size: 60px 60px; background-position: 0 0, 30px 30px; }
+    a { text-decoration: none; color: inherit; }
+    .container { width: 92%; max-width: 1200px; margin: 0 auto; }
+    .section-padding { padding: 68px 0; }
+    .bg-sky { background-color: var(--sky-blue); }
+    .bg-yellow { background-color: var(--soft-yellow); }
+
+    .top-bar { background: linear-gradient(90deg, #FF9A9E 0%, #FECFEF 100%); color: var(--text-dark); font-size: 13px; padding: 9px 0; font-weight: 600; }
+    .top-bar-content { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .contact-info { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+    .top-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge { background: var(--primary-blue); color: #fff; padding: 4px 12px; border-radius: 20px; font-size: 11.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 4px; }
+    .badge-green { background: var(--pharmacy-green); }
+    
+    .header { background: #ffffff; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06); position: sticky; top: 0; z-index: 1000; border-bottom: 3px solid var(--primary-blue); }
+    .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; position: relative; }
+    .logo-box { display: flex; align-items: center; gap: 12px; }
+    .brand-icon { width: 48px; height: 48px; border-radius: 14px; background: linear-gradient(135deg, var(--pharmacy-green), var(--primary-blue)); color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 22px; box-shadow: 0 4px 10px rgba(30, 158, 99, 0.25); flex-shrink: 0; }
+    .logo-title { font-size: 21px; font-weight: 700; color: var(--pharmacy-green); line-height: 1.15; }
+    .logo-sub { font-size: 11.5px; font-weight: 600; color: var(--primary-pink); display: block; }
+    
+    .nav-menu { display: flex; align-items: center; gap: 22px; }
+    .nav-menu a { font-size: 14px; font-weight: 600; color: var(--text-dark); transition: 0.25s; }
+    .nav-menu a:hover { color: var(--primary-pink); }
+    
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 22px; border-radius: 30px; font-weight: 700; font-size: 14px; border: none; cursor: pointer; transition: 0.25s; }
+    .btn-primary { background: var(--primary-blue); color: #fff; box-shadow: 0 4px 12px rgba(0, 168, 232, 0.28); }
+    .btn-green { background: var(--pharmacy-green); color: #fff; box-shadow: 0 4px 12px rgba(30, 158, 99, 0.28); }
+    .btn-sm { padding: 8px 16px; font-size: 12.5px; }
+    .hamburger { display: none; font-size: 24px; color: var(--text-dark); cursor: pointer; background: none; border: none; padding: 5px; }
+
+    .hero { background: linear-gradient(125deg, rgba(0, 168, 232, 0.9), rgba(30, 158, 99, 0.88)); color: #fff; padding: 65px 0; }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 35px; align-items: center; }
+    .hero-tag { background: #FFD166; color: var(--text-dark); padding: 5px 15px; border-radius: 20px; font-size: 12px; font-weight: 700; display: inline-block; margin-bottom: 14px; }
+    .hero h1 { font-size: 38px; line-height: 1.2; margin-bottom: 14px; }
+    .hero p { font-size: 15.5px; margin-bottom: 22px; opacity: 0.96; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-card { background: #ffffff; color: var(--text-dark); border-radius: 20px; padding: 24px; border: 4px solid var(--soft-yellow); box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12); }
+    .hero-card h3 { color: var(--pharmacy-green); font-size: 18px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    .quick-info-list { list-style: none; font-size: 13.5px; }
+    .quick-info-list li { padding: 7px 0; border-bottom: 1px dashed #e2e8f0; display: flex; justify-content: space-between; gap: 10px; }
+    .quick-info-list li:last-child { border-bottom: none; }
+    
+    .section-title { text-align: center; margin-bottom: 36px; }
+    .section-title span { color: var(--primary-pink); font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 4px; }
+    .section-title h2 { font-size: 30px; color: var(--text-dark); }
+    
+    .compliance-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .info-card { background: #ffffff; border-radius: 18px; padding: 22px; border: 2px solid var(--border-soft); border-top: 5px solid var(--primary-blue); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04); display: flex; flex-direction: column; }
+    .info-card.pink-top { border-top-color: var(--primary-pink); }
+    .info-card.green-top { border-top-color: var(--pharmacy-green); }
+    .info-card.yellow-top { border-top-color: #f39c12; }
+    .info-card .icon-badge { width: 42px; height: 42px; border-radius: 10px; background: var(--sky-blue); color: var(--primary-blue); display: flex; align-items: center; justify-content: center; font-size: 18px; margin-bottom: 12px; }
+    .info-card h3 { font-size: 16px; margin-bottom: 6px; }
+    .info-card .mono-val { font-weight: 700; font-size: 13px; color: var(--pharmacy-green); background: var(--pastel-green); padding: 6px 10px; border-radius: 8px; display: inline-block; margin: 6px 0; word-break: break-all; }
+    .info-card p { font-size: 13px; color: var(--text-muted); }
+    .doc-btn-wrap { margin-top: auto; padding-top: 15px; }
+    .btn-doc { background: #e2e8f0; color: var(--text-dark); width: 100%; font-size: 13px; padding: 10px; }
+    .btn-doc:hover { background: var(--primary-blue); color: #fff; }
+
+    .stock-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; background: #ffffff; padding: 16px 20px; border-radius: 16px; border: 2px solid var(--border-soft); margin-bottom: 20px; }
+    .stock-meta { font-size: 13.5px; font-weight: 600; color: var(--text-dark); display: flex; flex-direction: column; gap: 2px; }
+    .stock-sync-note { font-size: 11.5px; color: var(--text-muted); font-weight: 500; }
+    .stock-controls { display: flex; flex-wrap: wrap; gap: 10px; flex: 1; max-width: 560px; justify-content: flex-end; align-items: center; }
+    .stock-controls input, .stock-controls select { padding: 9px 14px; border-radius: 10px; border: 1.5px solid #cbd5e1; font-size: 13.5px; outline: none; background: #fff; }
+    .stock-controls input { flex: 1; min-width: 150px; }
+    
+    .btn-popup { background: var(--text-dark); color: #fff; padding: 9px 15px; font-size: 13px; border-radius: 10px; cursor: pointer; border: none; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; transition: 0.2s; }
+    .btn-popup:hover { background: var(--primary-blue); }
+
+    /* ===== Sheet-style table ===== */
+    .table-wrap { background: #ffffff; border-radius: 18px; border: 2px solid var(--border-soft); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04); overflow: hidden; }
+    .table-scroll-container { max-height: 550px; overflow-y: auto; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .table-scroll-container::-webkit-scrollbar { width: 8px; height: 8px; }
+    .table-scroll-container::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 10px; }
+    .table-scroll-container::-webkit-scrollbar-thumb { background: var(--primary-blue); border-radius: 10px; }
+
+    /* Sheet-exact styling: same wrap, same alignment */
+    table.sheet-table { width: 100%; border-collapse: collapse; min-width: 650px; table-layout: auto; }
+    table.sheet-table th,
+    table.sheet-table td {
+      padding: 10px 14px;
+      border: 1px solid #e2e8f0;          /* sheet-like grid lines */
+      font-size: 13.5px;
+      vertical-align: top;
+      white-space: normal;                 /* let text wrap like sheet */
+      word-wrap: break-word;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+      line-height: 1.45;
+      text-align: left;                    /* default sheet alignment */
+    }
+    table.sheet-table th {
+      background: var(--sky-blue);
+      color: var(--text-dark);
+      font-weight: 700;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      white-space: normal;
+    }
+    /* Right-align pure numeric cells, like Google Sheets default */
+    table.sheet-table td.is-numeric { text-align: right; }
+    /* First column bold like item name */
+    table.sheet-table td:first-child strong { color: var(--text-dark); }
+    table.sheet-table tr:last-child td { border-bottom: 1px solid #e2e8f0; }
+
+    /* Download bar */
+    .table-download-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 16px; background: #f8fafc; border-top: 2px solid var(--border-soft); }
+    .table-download-bar .dl-info { font-size: 12.5px; color: var(--text-muted); font-weight: 500; }
+    .btn-download { background: var(--pharmacy-green); color: #fff; padding: 10px 18px; font-size: 13px; border-radius: 10px; cursor: pointer; border: none; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; transition: 0.2s; box-shadow: 0 3px 10px rgba(30,158,99,0.25); }
+    .btn-download:hover { background: #178a55; transform: translateY(-1px); }
+
+    .modal-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.8); z-index: 9999; justify-content: center; align-items: center; }
+    .modal-overlay.active { display: flex; }
+    .modal-content { background: #fff; width: 95%; height: 90%; border-radius: 15px; padding: 20px; display: flex; flex-direction: column; position: relative; }
+    .modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; border-bottom: 2px solid var(--border-soft); padding-bottom: 10px; }
+    .modal-header h3 { color: var(--pharmacy-green); font-size: 20px; }
+    .btn-close-modal { background: #fee2e2; color: #991b1b; border: none; padding: 8px 15px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 14px; display: flex; align-items: center; gap: 6px; }
+    .btn-close-modal:hover { background: #fca5a5; }
+    .modal-body { flex: 1; overflow-y: auto; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+    .location-grid { display: grid; grid-template-columns: 1fr 1.35fr; gap: 28px; align-items: stretch; }
+    .address-box { background: #ffffff; border-radius: 20px; padding: 26px; border: 2px solid var(--border-soft); border-top: 5px solid var(--pharmacy-green); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04); display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
+    .address-lines p { font-size: 14px; color: var(--text-dark); margin-bottom: 10px; }
+    .map-box { background: #ffffff; border-radius: 20px; overflow: hidden; border: 4px solid #ffffff; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); min-height: 360px; }
+    .map-box iframe { width: 100%; height: 100%; min-height: 360px; border: 0; display: block; }
+
+    .footer { background: #2C3E50; color: #ffffff; padding: 40px 0 22px; border-top: 5px solid var(--primary-pink); }
+    .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; padding-bottom: 24px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+    .footer h3, .footer h4 { color: #FFD166; margin-bottom: 10px; font-size: 16px; }
+    .footer p, .footer li { font-size: 13px; color: #cbd5e1; list-style: none; margin-bottom: 6px; }
+    .footer-bottom { text-align: center; padding-top: 16px; font-size: 12.5px; color: #94a3b8; }
+
+    @media screen and (max-width: 768px) {
+      .top-bar { display: none; }
+      .hamburger { display: block; }
+      
+      .nav-menu { display: none; flex-direction: column; align-items: stretch; gap: 12px; position: absolute; top: 100%; left: 0; width: 100%; background: #ffffff; padding: 18px; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12); border-bottom: 3px solid var(--pharmacy-green); border-top: 1px solid #eee; }
+      .nav-menu.active { display: flex; }
+      .nav-menu a { padding: 10px 0; font-size: 15px; border-bottom: 1px dashed #eee; }
+      .nav-menu a:last-child { border-bottom: none; }
+      
+      .hero { padding: 45px 0; text-align: center; }
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 28px; }
+      .hero-actions { justify-content: center; flex-direction: column; }
+      .hero-actions .btn { width: 100%; padding: 14px; }
+      .hero-card { margin-top: 15px; text-align: left; }
+      .quick-info-list li { flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 0; }
+      
+      .section-padding { padding: 45px 0; }
+      .section-title h2 { font-size: 24px; }
+      
+      .compliance-grid { grid-template-columns: 1fr; }
+      
+      .stock-toolbar { flex-direction: column; align-items: flex-start; padding: 15px; }
+      .stock-controls { max-width: 100%; width: 100%; flex-direction: column; align-items: stretch; }
+      .stock-controls input, .stock-controls select, .btn-popup { width: 100%; padding: 12px; font-size: 14px; }
+      
+      .table-wrap { border-radius: 12px; }
+      .table-scroll-container { max-height: 400px; }
+      table.sheet-table th, table.sheet-table td { font-size: 12.5px; padding: 9px 10px; }
+      .table-download-bar { flex-direction: column; align-items: stretch; }
+      .btn-download { width: 100%; justify-content: center; padding: 12px; }
+      
+      .location-grid { grid-template-columns: 1fr; }
+      .address-box .btn { width: 100%; padding: 14px; }
+      .map-box, .map-box iframe { min-height: 250px; }
+      
+      .modal-content { width: 95%; height: 95%; padding: 15px; }
+      .modal-header h3 { font-size: 16px; }
+      .modal-header .btn-close-modal { padding: 6px 12px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="contact-info">
+        <span><i class="fa-solid fa-globe"></i> www.satgurumedicals.in</span>
+        <span><i class="fa-solid fa-phone"></i> <a href="tel:+917843858448">+91 78438 58448</a></span>
+        <span><i class="fa-solid fa-envelope"></i> <a href="mailto:satgurumedicalsbbk@gmail.com">satgurumedicalsbbk@gmail.com</a></span>
+      </div>
+      <div class="top-badges">
+        <span class="badge"><i class="fa-solid fa-clock"></i> 10:00 AM – 7:00 PM</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo-box">
+        <div class="brand-icon" aria-hidden="true"><i class="fa-solid fa-prescription-bottle-medical"></i></div>
+        <div>
+          <div class="logo-title">Satguru Medicals</div>
+          <span class="logo-sub">satgurumedicals.in</span>
+        </div>
+      </a>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#details">License Details</a>
+        <a href="#stock">Latest Record</a>
+        <a href="#location">Address & Map</a>
+      </nav>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag"><i class="fa-solid fa-capsules"></i> Trusted Local Medical Store</span>
+        <h1>Satguru Medicals — Authentic Medicines & Daily Healthcare</h1>
+        <p>Welcome to <strong>www.satgurumedicals.in</strong>. We provide 100% genuine medicines, specialized pediatric & dental care supplies, and daily healthcare essentials for your family.</p>
+        <div class="hero-actions">
+          <a href="#stock" class="btn btn-primary"><i class="fa-solid fa-pills"></i> View Latest Record</a>
+          <a href="tel:+917843858448" class="btn btn-green"><i class="fa-solid fa-phone"></i> Call +91 78438 58448</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3><i class="fa-solid fa-notes-medical"></i> Store Quick Info</h3>
+        <ul class="quick-info-list">
+          <li><span>Proprietor</span><strong>Mr. Putti Lal Yadav</strong></li>
+          <li><span>Pharmacist</span><strong>Ms. Savita Yadav</strong></li>
+          <li><span>Timings</span><strong>10:00 AM – 7:00 PM</strong></li>
+          <li><span>Helpline</span><strong>+91 78438 58448</strong></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="details" class="section-padding bg-sky">
+    <div class="container">
+      <div class="section-title">
+        <span>Store Credentials & Compliance</span>
+        <h2>Essential Store Details</h2>
+      </div>
+      <div class="compliance-grid">
+        <div class="info-card pink-top">
+          <div class="icon-badge"><i class="fa-solid fa-file-prescription"></i></div>
+          <h3>Drug Licenses (Retail & Wholesale)</h3>
+          <div class="mono-val">Retail: RLF20UP2025024528</div>
+          <div class="mono-val">Wholesale: RLF21UP2025024474</div>
+          <p>Valid Upto: <strong>06-Nov-2030</strong> (Issued by UP FDA)</p>
+          <div class="doc-btn-wrap">
+            <a href="documents.pdf" target="_blank" class="btn btn-doc"><i class="fa-solid fa-file-pdf"></i> View Official Documents (PDF)</a>
+          </div>
+        </div>
+        <div class="info-card yellow-top">
+          <div class="icon-badge"><i class="fa-solid fa-user-doctor"></i></div>
+          <h3>Registered Pharmacist</h3>
+          <div class="mono-val">Ms. Savita Yadav (D.Pharma)</div>
+          <p>Reg. Pharmacist On Duty • Mon–Sun: 10:00 AM to 7:00 PM • Batch & expiry verified billing.</p>
+        </div>
+        <div class="info-card green-top">
+          <div class="icon-badge"><i class="fa-solid fa-clock"></i></div>
+          <h3>Store Timings & Facilities</h3>
+          <div class="mono-val">Open Daily: 10:00 AM – 7:00 PM</div>
+          <p>We offer genuine medicines, specialized pediatric & dental care products, and accept all digital payments (UPI/Cards).</p>
+        </div>
+        <div class="info-card">
+          <div class="icon-badge"><i class="fa-solid fa-phone-volume"></i></div>
+          <h3>Direct Helpline & Email</h3>
+          <div class="mono-val">+91 78438 58448</div>
+          <p>Email: <a href="mailto:satgurumedicalsbbk@gmail.com">satgurumedicalsbbk@gmail.com</a> • Medicine availability inquiry.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stock" class="section-padding">
+    <div class="container">
+      <div class="section-title">
+        <span>Live Store Inventory</span>
+        <h2>Latest Record Update</h2>
+      </div>
+
+      <div class="stock-toolbar">
+        <div class="stock-meta">
+          <div><i class="fa-solid fa-kit-medical" style="color: var(--pharmacy-green);"></i> Record Cycle: <span id="stockMonthLabel">December 2026</span></div>
+          <span class="stock-sync-note" id="syncStatusText">Synced live with Google Sheet</span>
+        </div>
+        <div class="stock-controls">
+          <input type="text" id="stockSearch" placeholder="Search medicine or sheet entry..." />
+          <select id="categoryFilter"><option value="ALL">All Categories</option></select>
+          <button class="btn-popup" onclick="openFullView()"><i class="fa-solid fa-expand"></i> Full View</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-scroll-container">
+          <table class="sheet-table">
+            <thead id="stockTableHead"></thead>
+            <tbody id="stockTableBody"></tbody>
+          </table>
+        </div>
+        <!-- DOWNLOAD BUTTON AT LAST -->
+        <div class="table-download-bar">
+          <span class="dl-info" id="downloadInfo"><i class="fa-solid fa-circle-info"></i> Downloads currently visible records as CSV (opens in Excel / Google Sheets).</span>
+          <button class="btn-download" onclick="downloadSheetCSV()"><i class="fa-solid fa-file-csv"></i> Download Sheet (CSV)</button>
+        </div>
+      </div>
+      <p style="text-align: center; font-size: 11px; color: #888; margin-top: 8px;">
+        <i class="fa-solid fa-arrows-left-right"></i> Swipe left/right to see full sheet on mobile
+      </p>
+    </div>
+  </section>
+
+  <div class="modal-overlay" id="stockModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-pills"></i> Latest Record Sheet</h3>
+        <button class="btn-close-modal" onclick="closeFullView()"><i class="fa-solid fa-xmark"></i> Back</button>
+      </div>
+      <div class="modal-body">
+        <table class="sheet-table" style="min-width: 100%;">
+          <thead id="modalStockHead"></thead>
+          <tbody id="modalStockBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <section id="location" class="section-padding bg-yellow">
+    <div class="container">
+      <div class="section-title">
+        <span>Find Us Easily</span>
+        <h2>Store Address & Directions</h2>
+      </div>
+      <div class="location-grid">
+        <div class="address-box">
+          <div class="address-lines">
+            <h3 style="color: var(--pharmacy-green); font-size: 19px; margin-bottom: 12px;"><i class="fa-solid fa-location-dot"></i> Satguru Medicals</h3>
+            <p>
+              <strong>Address:</strong> 510, Satyapremi Nagar, Kamariya Bagh Road, Head Post Office, Nawabganj<br />
+              <strong>District / State:</strong> Barabanki, Uttar Pradesh – 225001
+            </p>
+            <p>
+              <strong>Proprietor:</strong> Mr. Putti Lal Yadav<br />
+              <strong>Mobile Number:</strong> <a href="tel:+917843858448">+91 78438 58448</a><br />
+              <strong>Email:</strong> <a href="mailto:satgurumedicalsbbk@gmail.com">satgurumedicalsbbk@gmail.com</a><br />
+              <strong>Store Hours:</strong> Daily, 10:00 AM – 7:00 PM
+            </p>
+          </div>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Kamariya+Bagh+Rd,+Satyapremi+Nagar,+Barabanki,+Uttar+Pradesh+225001" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <i class="fa-solid fa-diamond-turn-right"></i> Get Google Maps Directions
+          </a>
+        </div>
+        <div class="map-box">
+          <iframe title="Satguru Medicals Location Map" src="https://maps.google.com/maps?q=Kamariya%20Bagh%20Rd%2C%20Satyapremi%20Nagar%2C%20Barabanki%2C%20Uttar%20Pradesh%20225001&t=&z=16&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Satguru Medicals</h3>
+        <p>Official Website: www.satgurumedicals.in</p>
+        <p>510, Satyapremi Nagar, Kamariya Bagh Road, Barabanki, UP – 225001</p>
+      </div>
+      <div>
+        <h4>Compliance Details</h4>
+        <p>Proprietor: Mr. Putti Lal Yadav</p>
+        <p>Drug License: RLF20UP2025024528 / RLF21UP2025024474</p>
+        <p>Valid Upto: 06-Nov-2030</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Mobile: +91 78438 58448</p>
+        <p>Email: <a href="mailto:satgurumedicalsbbk@gmail.com" style="color:#cbd5e1;">satgurumedicalsbbk@gmail.com</a></p>
+        <p>Timings: Daily, 10:00 AM – 7:00 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span id="yearSpan">2026</span> Satguru Medicals (www.satgurumedicals.in). All Rights Reserved.</div>
+  </footer>
+
+  <script>
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navMenu = document.getElementById('navMenu');
+    hamburgerBtn.addEventListener('click', () => navMenu.classList.toggle('active'));
+    document.querySelectorAll('.nav-menu a').forEach(link => link.addEventListener('click', () => navMenu.classList.remove('active')));
+
+    function openFullView() { document.getElementById('stockModal').classList.add('active'); document.body.style.overflow = 'hidden'; }
+    function closeFullView() { document.getElementById('stockModal').classList.remove('active'); document.body.style.overflow = 'auto'; }
+
+    // ============================================================
+    // LIVE SHEET SYNC — EXACT SHEET LOOK (wrap + alignment)
+    // ============================================================
+    const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSOPGEaR0-6BdTi9FbCPBbcAMHyn0h-V8dB0eqIYfGMRi4ukno_u8YOz9SDjaFYU61w_Qahzenzfgb8/pub?gid=1629965996&single=true&output=csv";
+
+    let sheetHeaders = ["Medicine / Item", "Category", "Pack", "MRP", "Status"];
+    let sheetRows = [
+      ["Pediatric Oral Rehydration Salts (ORS)", "Pediatric & Baby", "21.8g Sachet", "25", "In Stock"],
+      ["Child Fever Suspension (120mg/5ml)", "Pediatric & Baby", "60ml Bottle", "48", "In Stock"]
+    ];
+    let categoryColIndex = 1;
+    let visibleRowsCache = [];   // for download (respects current filter)
+
+    const stockTableHead = document.getElementById('stockTableHead');
+    const stockTableBody = document.getElementById('stockTableBody');
+    const modalStockHead = document.getElementById('modalStockHead');
+    const modalStockBody = document.getElementById('modalStockBody');
+    const stockSearch = document.getElementById('stockSearch');
+    const categoryFilter = document.getElementById('categoryFilter');
+    const syncStatusText = document.getElementById('syncStatusText');
+    const downloadInfo = document.getElementById('downloadInfo');
+
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    /* Robust CSV parser: handles quotes, commas, CRLF, and newlines INSIDE quoted cells */
+    function parseCSV(text) {
+      const rows = [];
+      let row = [];
+      let current = '';
+      let inQuotes = false;
+
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        const next = text[i + 1];
+
+        if (ch === '"') {
+          if (inQuotes && next === '"') { current += '"'; i++; }
+          else { inQuotes = !inQuotes; }
+        } else if (ch === ',' && !inQuotes) {
+          row.push(current);
+          current = '';
+        } else if ((ch === '\r' || ch === '\n') && !inQuotes) {
+          if (ch === '\r' && next === '\n') i++;
+          row.push(current);
+          if (row.some(cell => cell !== '')) rows.push(row);
+          row = []; current = '';
+        } else {
+          current += ch;
+        }
+      }
+      if (current.length > 0 || row.length > 0) {
+        row.push(current);
+        if (row.some(cell => cell !== '')) rows.push(row);
+      }
+      return rows;
+    }
+
+    function renderHeaders() {
+      const headerHtml = `<tr>${sheetHeaders.map(h => `<th>${escapeHtml(h)}</th>`).join('')}</tr>`;
+      stockTableHead.innerHTML = headerHtml;
+      modalStockHead.innerHTML = headerHtml;
+    }
+
+    function populateCategoryDropdown() {
+      const detectedIndex = sheetHeaders.findIndex(h => h.toLowerCase().includes('category'));
+      categoryColIndex = detectedIndex !== -1 ? detectedIndex : (sheetHeaders.length > 1 ? 1 : -1);
+
+      if (categoryColIndex === -1) { categoryFilter.style.display = 'none'; return; }
+      categoryFilter.style.display = '';
+
+      const categories = [...new Set(sheetRows.map(r => (r[categoryColIndex] || '').trim()).filter(Boolean))];
+      categoryFilter.innerHTML = `<option value="ALL">All Categories</option>` +
+        categories.map(cat => `<option value="${escapeHtml(cat)}">${escapeHtml(cat)}</option>`).join('');
+    }
+
+    async function loadStock() {
+      renderHeaders();
+      stockTableBody.innerHTML = `<tr><td colspan="${sheetHeaders.length}" style="text-align:center; padding:20px;">Loading latest record...</td></tr>`;
+
+      try {
+        const separator = SHEET_CSV_URL.includes('?') ? '&' : '?';
+        const response = await fetch(`${SHEET_CSV_URL}${separator}t=${Date.now()}`);
+        if (!response.ok) throw new Error("Network error");
+
+        const csvText = await response.text();
+        const parsed = parseCSV(csvText);
+
+        if (parsed.length > 0) {
+          sheetHeaders = parsed[0].map(h => h.trim());
+          const colCount = sheetHeaders.length;
+          sheetRows = parsed.slice(1).map(r => {
+            const normalized = [];
+            for (let c = 0; c < colCount; c++) normalized.push(r[c] !== undefined ? r[c] : '');
+            return normalized;
+          });
+          syncStatusText.textContent = `Synced live (${sheetRows.length} records)`;
+        }
+      } catch (error) {
+        console.error("Latest record load error:", error);
+        syncStatusText.textContent = "Showing offline backup";
+      }
+
+      renderHeaders();
+      populateCategoryDropdown();
+      renderStock();
+    }
+
+    /* Detect if a string is a pure number (like Google Sheets right-aligns numbers) */
+    function isNumericCell(str) {
+      if (str === null || str === undefined) return false;
+      const s = String(str).trim();
+      if (!s) return false;
+      // allow ₹ symbol, commas, decimals, %
+      const cleaned = s.replace(/[₹,\s%]/g, '');
+      return cleaned !== '' && !isNaN(Number(cleaned));
+    }
+
+    function buildRowsHtml(rows) {
+      const colCount = sheetHeaders.length;
+      if (!rows.length) {
+        return `<tr><td colspan="${colCount}" style="text-align:center; padding:20px;">No matching records found.</td></tr>`;
+      }
+      return rows.map(row => {
+        const cellsHtml = row.map((cell, idx) => {
+          const val = escapeHtml(cell);
+          const numericClass = isNumericCell(cell) ? ' class="is-numeric"' : '';
+          return idx === 0
+            ? `<td${numericClass}><strong>${val}</strong></td>`
+            : `<td${numericClass}>${val}</td>`;
+        }).join('');
+        return `<tr>${cellsHtml}</tr>`;
+      }).join('');
+    }
+
+    function renderStock() {
+      const term = stockSearch.value.trim().toLowerCase();
+      const cat = categoryFilter.value;
+
+      const filtered = sheetRows.filter(row => {
+        const matchesCat =
+          cat === "ALL" ||
+          categoryColIndex === -1 ||
+          (row[categoryColIndex] || '').trim() === cat;
+        const matchesTerm =
+          !term || row.some(cell => String(cell || '').toLowerCase().includes(term));
+        return matchesCat && matchesTerm;
+      });
+
+      visibleRowsCache = filtered;
+      const html = buildRowsHtml(filtered);
+      stockTableBody.innerHTML = html;
+      modalStockBody.innerHTML = html;
+
+      downloadInfo.innerHTML = `<i class="fa-solid fa-circle-info"></i> Downloads <strong>${filtered.length}</strong> currently visible record(s) as CSV (opens in Excel / Google Sheets).`;
+    }
+
+    /* ---------- CSV DOWNLOAD ---------- */
+    function csvEscape(val) {
+      const s = String(val ?? '');
+      if (/[",\n\r]/.test(s)) {
+        return '"' + s.replace(/"/g, '""') + '"';
+      }
+      return s;
+    }
+
+    function downloadSheetCSV() {
+      const rows = visibleRowsCache.length ? visibleRowsCache : sheetRows;
+      if (!rows.length) { alert("No records to download."); return; }
+
+      const lines = [];
+      lines.push(sheetHeaders.map(csvEscape).join(','));
+      rows.forEach(r => lines.push(r.map(csvEscape).join(',')));
+
+      // prepend UTF-8 BOM so Excel opens ₹ and Hindi correctly
+      const csvContent = "\uFEFF" + lines.join("\r\n");
+      const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+
+      const now = new Date();
+      const stamp = `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+      const filename = `Satguru-Medicals-Record-${stamp}.csv`;
+
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    stockSearch.addEventListener('input', renderStock);
+    categoryFilter.addEventListener('change', renderStock);
+
+    loadStock();
+
+    const now = new Date();
+    document.getElementById('stockMonthLabel').textContent = now.toLocaleString('en-US', { month: 'long', year: 'numeric' });
+    document.getElementById('yearSpan').textContent = now.getFullYear();
+  </script>
+</body>
+</html>
