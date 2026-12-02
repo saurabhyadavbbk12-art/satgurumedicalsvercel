@@ -74,7 +74,6 @@
     .contact-info { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
     .top-badges { display: flex; flex-wrap: wrap; gap: 8px; }
     .badge { background: var(--primary-blue); color: #fff; padding: 4px 12px; border-radius: 20px; font-size: 11.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 4px; }
-    .badge-green { background: var(--pharmacy-green); }
     
     .header { background: #ffffff; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06); position: sticky; top: 0; z-index: 1000; border-bottom: 3px solid var(--primary-blue); }
     .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; position: relative; }
@@ -90,7 +89,6 @@
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 22px; border-radius: 30px; font-weight: 700; font-size: 14px; border: none; cursor: pointer; transition: 0.25s; }
     .btn-primary { background: var(--primary-blue); color: #fff; box-shadow: 0 4px 12px rgba(0, 168, 232, 0.28); }
     .btn-green { background: var(--pharmacy-green); color: #fff; box-shadow: 0 4px 12px rgba(30, 158, 99, 0.28); }
-    .btn-sm { padding: 8px 16px; font-size: 12.5px; }
     .hamburger { display: none; font-size: 24px; color: var(--text-dark); cursor: pointer; background: none; border: none; padding: 5px; }
 
     .hero { background: linear-gradient(125deg, rgba(0, 168, 232, 0.9), rgba(30, 158, 99, 0.88)); color: #fff; padding: 65px 0; }
@@ -132,27 +130,27 @@
     .btn-popup { background: var(--text-dark); color: #fff; padding: 9px 15px; font-size: 13px; border-radius: 10px; cursor: pointer; border: none; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; transition: 0.2s; }
     .btn-popup:hover { background: var(--primary-blue); }
 
-    /* ===== Sheet-style table ===== */
+    /* ===== Sheet-style table with left/right scroll & inline MRP ===== */
     .table-wrap { background: #ffffff; border-radius: 18px; border: 2px solid var(--border-soft); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04); overflow: hidden; }
-    .table-scroll-container { max-height: 550px; overflow-y: auto; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-    .table-scroll-container::-webkit-scrollbar { width: 8px; height: 8px; }
-    .table-scroll-container::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 10px; }
+    .table-scroll-container { max-height: 550px; overflow-y: auto; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-gutter: stable; }
+    .table-scroll-container::-webkit-scrollbar { width: 9px; height: 9px; }
+    .table-scroll-container::-webkit-scrollbar-track { background: #eef2f6; border-radius: 10px; }
     .table-scroll-container::-webkit-scrollbar-thumb { background: var(--primary-blue); border-radius: 10px; }
+    .table-scroll-container::-webkit-scrollbar-thumb:hover { background: var(--pharmacy-green); }
 
-    /* Sheet-exact styling: same wrap, same alignment */
-    table.sheet-table { width: 100%; border-collapse: collapse; min-width: 650px; table-layout: auto; }
+    table.sheet-table { width: 100%; border-collapse: collapse; min-width: 780px; table-layout: auto; }
     table.sheet-table th,
     table.sheet-table td {
       padding: 10px 14px;
-      border: 1px solid #e2e8f0;          /* sheet-like grid lines */
+      border: 1px solid #e2e8f0;
       font-size: 13.5px;
       vertical-align: top;
-      white-space: normal;                 /* let text wrap like sheet */
+      white-space: normal;
       word-wrap: break-word;
       word-break: break-word;
       overflow-wrap: anywhere;
       line-height: 1.45;
-      text-align: left;                    /* default sheet alignment */
+      text-align: left;
     }
     table.sheet-table th {
       background: var(--sky-blue);
@@ -161,11 +159,17 @@
       position: sticky;
       top: 0;
       z-index: 10;
-      white-space: normal;
+      white-space: nowrap;
     }
-    /* Right-align pure numeric cells, like Google Sheets default */
-    table.sheet-table td.is-numeric { text-align: right; }
-    /* First column bold like item name */
+    /* Keep MRP and numeric columns on a single crisp line */
+    table.sheet-table th.mrp-col,
+    table.sheet-table td.mrp-col,
+    table.sheet-table th.is-numeric,
+    table.sheet-table td.is-numeric {
+      text-align: right;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
     table.sheet-table td:first-child strong { color: var(--text-dark); }
     table.sheet-table tr:last-child td { border-bottom: 1px solid #e2e8f0; }
 
@@ -195,6 +199,34 @@
     .footer h3, .footer h4 { color: #FFD166; margin-bottom: 10px; font-size: 16px; }
     .footer p, .footer li { font-size: 13px; color: #cbd5e1; list-style: none; margin-bottom: 6px; }
     .footer-bottom { text-align: center; padding-top: 16px; font-size: 12.5px; color: #94a3b8; }
+    .footer-credit {
+      margin-top: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 15px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 12px;
+      font-weight: 700;
+      background-image: linear-gradient(90deg, #ff595e, #ffca3a, #8ac926, #1982c4, #6a4c93, #ff595e);
+      background-size: 250% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+      animation: barabanksRainbow 4s linear infinite;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .footer-credit:hover {
+      border-color: #ffca3a;
+      transform: translateY(-1px);
+    }
+    @keyframes barabanksRainbow {
+      0% { background-position: 0% center; }
+      100% { background-position: 250% center; }
+    }
 
     @media screen and (max-width: 768px) {
       .top-bar { display: none; }
@@ -360,14 +392,13 @@
             <tbody id="stockTableBody"></tbody>
           </table>
         </div>
-        <!-- DOWNLOAD BUTTON AT LAST -->
         <div class="table-download-bar">
           <span class="dl-info" id="downloadInfo"><i class="fa-solid fa-circle-info"></i> Downloads currently visible records as CSV (opens in Excel / Google Sheets).</span>
           <button class="btn-download" onclick="downloadSheetCSV()"><i class="fa-solid fa-file-csv"></i> Download Sheet (CSV)</button>
         </div>
       </div>
       <p style="text-align: center; font-size: 11px; color: #888; margin-top: 8px;">
-        <i class="fa-solid fa-arrows-left-right"></i> Swipe left/right to see full sheet on mobile
+        <i class="fa-solid fa-arrows-left-right"></i> Scroll left/right inside the box to view full record rows
       </p>
     </div>
   </section>
@@ -379,7 +410,7 @@
         <button class="btn-close-modal" onclick="closeFullView()"><i class="fa-solid fa-xmark"></i> Back</button>
       </div>
       <div class="modal-body">
-        <table class="sheet-table" style="min-width: 100%;">
+        <table class="sheet-table" style="min-width: 780px;">
           <thead id="modalStockHead"></thead>
           <tbody id="modalStockBody"></tbody>
         </table>
@@ -439,7 +470,12 @@
         <p>Timings: Daily, 10:00 AM – 7:00 PM</p>
       </div>
     </div>
-    <div class="footer-bottom">© <span id="yearSpan">2026</span> Satguru Medicals (www.satgurumedicals.in). All Rights Reserved.</div>
+    <div class="footer-bottom">
+      <div>© <span id="yearSpan">2026</span> Satguru Medicals (www.satgurumedicals.in). All Rights Reserved.</div>
+      <a href="#" target="_blank" rel="noopener noreferrer" class="footer-credit">
+        <i class="fa-solid fa-sparkles"></i> Created by Barabanks
+      </a>
+    </div>
   </footer>
 
   <script>
@@ -462,7 +498,7 @@
       ["Child Fever Suspension (120mg/5ml)", "Pediatric & Baby", "60ml Bottle", "48", "In Stock"]
     ];
     let categoryColIndex = 1;
-    let visibleRowsCache = [];   // for download (respects current filter)
+    let visibleRowsCache = [];
 
     const stockTableHead = document.getElementById('stockTableHead');
     const stockTableBody = document.getElementById('stockTableBody');
@@ -475,13 +511,12 @@
 
     function escapeHtml(value) {
       return String(value ?? '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
+        .replace(/&/g, '&')
+        .replace(/</g, '<')
+        .replace(/>/g, '>')
+        .replace(/"/g, '"');
     }
 
-    /* Robust CSV parser: handles quotes, commas, CRLF, and newlines INSIDE quoted cells */
     function parseCSV(text) {
       const rows = [];
       let row = [];
@@ -514,8 +549,23 @@
       return rows;
     }
 
+    function isMrpHeader(headerText) {
+      return String(headerText || '').toLowerCase().replace(/[^a-z]/g, '').includes('mrp');
+    }
+
+    function isNumericCell(str) {
+      if (str === null || str === undefined) return false;
+      const s = String(str).trim();
+      if (!s) return false;
+      const cleaned = s.replace(/[₹,\s%]/g, '');
+      return cleaned !== '' && !isNaN(Number(cleaned));
+    }
+
     function renderHeaders() {
-      const headerHtml = `<tr>${sheetHeaders.map(h => `<th>${escapeHtml(h)}</th>`).join('')}</tr>`;
+      const headerHtml = `<tr>${sheetHeaders.map(h => {
+        const cls = isMrpHeader(h) ? ' class="mrp-col is-numeric"' : '';
+        return `<th${cls}>${escapeHtml(h)}</th>`;
+      }).join('')}</tr>`;
       stockTableHead.innerHTML = headerHtml;
       modalStockHead.innerHTML = headerHtml;
     }
@@ -564,16 +614,6 @@
       renderStock();
     }
 
-    /* Detect if a string is a pure number (like Google Sheets right-aligns numbers) */
-    function isNumericCell(str) {
-      if (str === null || str === undefined) return false;
-      const s = String(str).trim();
-      if (!s) return false;
-      // allow ₹ symbol, commas, decimals, %
-      const cleaned = s.replace(/[₹,\s%]/g, '');
-      return cleaned !== '' && !isNaN(Number(cleaned));
-    }
-
     function buildRowsHtml(rows) {
       const colCount = sheetHeaders.length;
       if (!rows.length) {
@@ -581,11 +621,16 @@
       }
       return rows.map(row => {
         const cellsHtml = row.map((cell, idx) => {
-          const val = escapeHtml(cell);
-          const numericClass = isNumericCell(cell) ? ' class="is-numeric"' : '';
+          const rawStr = String(cell ?? '').trim();
+          const singleLineVal = isMrpHeader(sheetHeaders[idx]) ? rawStr.replace(/\s+/g, ' ') : String(cell ?? '');
+          const val = escapeHtml(singleLineVal);
+          const classes = [];
+          if (isMrpHeader(sheetHeaders[idx])) classes.push('mrp-col');
+          if (isNumericCell(cell)) classes.push('is-numeric');
+          const classAttr = classes.length ? ` class="${classes.join(' ')}"` : '';
           return idx === 0
-            ? `<td${numericClass}><strong>${val}</strong></td>`
-            : `<td${numericClass}>${val}</td>`;
+            ? `<td${classAttr}><strong>${val}</strong></td>`
+            : `<td${classAttr}>${val}</td>`;
         }).join('');
         return `<tr>${cellsHtml}</tr>`;
       }).join('');
@@ -613,7 +658,6 @@
       downloadInfo.innerHTML = `<i class="fa-solid fa-circle-info"></i> Downloads <strong>${filtered.length}</strong> currently visible record(s) as CSV (opens in Excel / Google Sheets).`;
     }
 
-    /* ---------- CSV DOWNLOAD ---------- */
     function csvEscape(val) {
       const s = String(val ?? '');
       if (/[",\n\r]/.test(s)) {
@@ -630,7 +674,6 @@
       lines.push(sheetHeaders.map(csvEscape).join(','));
       rows.forEach(r => lines.push(r.map(csvEscape).join(',')));
 
-      // prepend UTF-8 BOM so Excel opens ₹ and Hindi correctly
       const csvContent = "\uFEFF" + lines.join("\r\n");
       const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
 
